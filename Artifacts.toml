@@ -1,6 +1,6 @@
 [Wayland_protocols]
-git-tree-sha1 = "6f2b784592cf30d2e4c03873f8cfcb0e05beecf7"
+git-tree-sha1 = "4267102a925bdfaed4bb03b2a81e3868380a27f3"
 
     [[Wayland_protocols.download]]
-    sha256 = "93be432a55d7dce9878654367dd1912fba393ca22b3bf81c9e650f3711976f6f"
-    url = "https://github.com/JuliaBinaryWrappers/Wayland_protocols_jll.jl/releases/download/Wayland_protocols-v1.44.0+0/Wayland_protocols.v1.44.0.any.tar.gz"
+    sha256 = "ec17349c9da08f02508a1ac0fe046f8d7ae00c89e72a78391ec5847b4b552d74"
+    url = "https://github.com/JuliaBinaryWrappers/Wayland_protocols_jll.jl/releases/download/Wayland_protocols-v1.50.0+0/Wayland_protocols.v1.50.0.any.tar.gz"
